@@ -4,7 +4,7 @@ Collection of notebooks and scripts for practicing logical reasoning, control fl
 
 ## Contents
 - **Colab Notebooks:** Structured programming and logic exercises (`Raciocinio_Logico_Python.ipynb`).
-- **Mini-Projects / Scripts:** 
+- **Mini-Projects / Scripts** 
 
 ## How to Run
 - **Notebooks:** Open the `.ipynb` files in Google Colab and run all cells.
